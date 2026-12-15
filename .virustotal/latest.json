@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:17:28.988Z",
+  "generatedAt": "2026-12-15T11:05:13.624Z",
   "scannedFiles": 8,
   "results": [
     {
@@ -25,7 +25,7 @@
     {
       "file": "SECURITY.md",
       "found": false,
-      "sha256": "847c27d26686286969f87a955f3fde8873fb50d94611f69c414c27f9d5091afe"
+      "sha256": "5ecdbcb976c1ad9e325b91ca35d8fcc68ef880d9be40a4d369d7b023250b2159"
     },
     {
       "file": ".github/workflows/ci.yml",
